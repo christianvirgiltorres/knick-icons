@@ -4,7 +4,7 @@
 
 ## Browse and download
 
-Open `index.html` from this repository in a browser. Search by name or use, select an icon and choose **Download SVG**. You can also copy any file from `icons/` directly into your project.
+Browse the [live gallery](https://christianvirgiltorres.github.io/knick-icons/), or open `index.html` from this repository in a browser. Search by name or use, select an icon and choose **Download SVG**. You can also copy any file from `icons/` directly into your project.
 
 ```html
 <button aria-label="Archive message">
