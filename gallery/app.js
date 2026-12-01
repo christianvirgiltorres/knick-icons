@@ -9,18 +9,43 @@ function displayName(slug) {
   return words[0].toUpperCase() + words.slice(1);
 }
 
-function showIcon(name) {
-  const icon = icons.find(item => item.name === name);
-  const file = "icons/" + icon.name + ".svg";
-  document.querySelector("#detail-title").textContent = displayName(name);
-  document.querySelector("#large").src = file;
+let current = null;
+let variant = "";
+const stillMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+function renderDetail() {
+  const icon = current;
   const download = document.querySelector("#download");
-  // A blob also downloads when the gallery is opened directly from disk.
-  download.href = URL.createObjectURL(new Blob([icon.svg], { type: "image/svg+xml" }));
-  download.download = icon.name + ".svg";
-  componentCode.textContent = 'import { ' + icon.component + ' } from "knick-icons";\n\n<' + icon.component + ' size={24} />';
+  for (const button of document.querySelectorAll("#variants button")) {
+    button.setAttribute("aria-pressed", String(button.dataset.variant === variant));
+  }
+  if (!variant) {
+    document.querySelector("#large").src = "icons/" + icon.name + ".svg";
+    // A blob also downloads when the gallery is opened directly from disk.
+    download.href = URL.createObjectURL(new Blob([icon.svg], { type: "image/svg+xml" }));
+    download.download = icon.name + ".svg";
+    componentCode.textContent = 'import { ' + icon.component + ' } from "knick-icons";\n\n<' + icon.component + ' size={24} />';
+  } else {
+    // The preview is a light surface, so show the light-surface glow file (still under reduced motion).
+    const file = "glow/" + variant + "/" + icon.name + ".light" + (stillMotion.matches ? ".still" : "") + ".svg";
+    document.querySelector("#large").src = file;
+    download.href = file;
+    download.download = icon.name + "-" + variant + "-light.svg";
+    componentCode.textContent = 'import { GlowIcon } from "knick-icons/glow";\n\n<GlowIcon name="' + icon.name + '" variant="' + variant + '" surface="light" />';
+  }
   feedback.textContent = "";
+}
+
+function showIcon(name) {
+  current = icons.find(item => item.name === name);
+  variant = "";
+  document.querySelector("#detail-title").textContent = displayName(name);
+  renderDetail();
   detail.showModal();
+}
+
+for (const button of document.querySelectorAll("#variants button")) {
+  button.onclick = () => { variant = button.dataset.variant; renderDetail(); };
 }
 
 function renderCollection() {

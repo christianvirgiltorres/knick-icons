@@ -1,7 +1,7 @@
 {
   "name": "knick-icons",
-  "version": "0.2.0",
-  "description": "Static glass icons for React and the web.",
+  "version": "0.3.0",
+  "description": "Static glass icons for React and the web, with optional animated glow variants.",
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
@@ -9,9 +9,11 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./glow": { "types": "./dist/glow.d.ts", "import": "./dist/glow.js" },
+    "./glow/*": "./glow/*",
     "./icons/*.svg": "./icons/*.svg"
   },
-  "files": ["dist", "icons", "LICENSE", "README.md"],
+  "files": ["dist", "icons", "glow", "LICENSE", "README.md", "CHANGELOG.md"],
   "peerDependencies": { "react": "^18.0.0 || ^19.0.0" },
   "scripts": {
     "build": "python3 scripts/build.py",

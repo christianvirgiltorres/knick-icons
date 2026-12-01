@@ -160,3 +160,4 @@ export { VolumeOn } from "./volume-on.js";
 export { Warning } from "./warning.js";
 export { WeatherMoon } from "./weather-moon.js";
 export { Windmill } from "./windmill.js";
+export { GlowIcon, OuterGlow, InnerGlow, BothGlow, glowSrc, GLOW_VARIANTS } from "./glow.js";

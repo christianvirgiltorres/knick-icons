@@ -162,3 +162,5 @@ export declare function VolumeOn(props?: IconProps): ReactElement;
 export declare function Warning(props?: IconProps): ReactElement;
 export declare function WeatherMoon(props?: IconProps): ReactElement;
 export declare function Windmill(props?: IconProps): ReactElement;
+export { GlowIcon, OuterGlow, InnerGlow, BothGlow, glowSrc, GLOW_VARIANTS } from "./glow.js";
+export type { GlowIconProps, GlowIconName, GlowVariant, GlowSurface, GlowSrcOptions } from "./glow.js";
