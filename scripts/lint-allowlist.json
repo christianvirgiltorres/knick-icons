@@ -1,0 +1,90 @@
+{
+  "description": "Intentional or deferred lint exceptions. Remove a row when the icon is fixed. Each entry is a rule plus slug.",
+  "exceptions": [
+    {
+      "rule": "title-acronym",
+      "slug": "qr-code",
+      "reason": "Current title is 'Qr Code'. Change it to 'QR Code' in a typography pass; do not leave this allowlisted once the SVG is updated."
+    },
+    {
+      "rule": "title-acronym",
+      "slug": "rss",
+      "reason": "Current title is 'Rss'. Change it to 'RSS' in a typography pass; do not leave this allowlisted once the SVG is updated."
+    },
+    {
+      "rule": "numeric-suffix-without-base",
+      "slug": "music-note-2",
+      "reason": "There is no music-note icon yet. Add the base drawing or rename this file when the music set is completed."
+    },
+    {
+      "rule": "incomplete-pair",
+      "slug": "toggle-left",
+      "reason": "No toggle-right partner yet. Add it when the toggle set is completed."
+    },
+    {
+      "rule": "incomplete-pair",
+      "slug": "stop-circle",
+      "reason": "No unsuffixed stop partner yet. Add it when the media set is completed."
+    },
+    {
+      "rule": "incomplete-pair",
+      "slug": "error-circle",
+      "reason": "Status icons are circle-only by design."
+    },
+    {
+      "rule": "incomplete-pair",
+      "slug": "help-circle",
+      "reason": "Status icons are circle-only by design."
+    },
+    {
+      "rule": "incomplete-pair",
+      "slug": "info-circle",
+      "reason": "Status icons are circle-only by design."
+    },
+    {
+      "rule": "incomplete-pair",
+      "slug": "success-circle",
+      "reason": "Status icons are circle-only by design."
+    },
+    {
+      "rule": "path-style",
+      "slug": "arrow-down",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "arrow-left",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "arrow-right",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "arrow-up",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "chevron-down",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "chevron-left",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "chevron-right",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    },
+    {
+      "rule": "path-style",
+      "slug": "chevron-up",
+      "reason": "Known spaced path data. Normalize to the compact style used by the rest of the set in a hygiene pass."
+    }
+  ]
+}
