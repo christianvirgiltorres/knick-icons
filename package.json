@@ -1,0 +1,20 @@
+{
+  "name": "knick-icons",
+  "version": "0.2.0",
+  "description": "Static glass icons for React and the web.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
+    "./icons/*.svg": "./icons/*.svg"
+  },
+  "files": ["dist", "icons", "LICENSE", "README.md"],
+  "peerDependencies": { "react": "^18.0.0 || ^19.0.0" },
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "prepack": "npm run build"
+  }
+}

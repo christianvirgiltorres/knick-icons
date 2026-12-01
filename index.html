@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Knick — Glass icons</title><link rel="stylesheet" href="gallery/style.css"></head>
+<body><header><div class="brand"><i aria-hidden="true"></i>Knick</div><nav aria-label="Main"><a href="#collection">Collection</a><a href="LICENSE" download>MIT license ↗</a></nav></header>
+<main>
+<section class="intro" aria-labelledby="heading"><div><h1 id="heading">Glass icons<span>.</span></h1>
+<p>Original interface icons in graphite and frosted glass. Download an SVG or use it in React.</p></div>
+<div class="specimens" aria-label="Featured icons">
+<button data-name="camera" aria-label="View Camera"><img src="icons/camera.svg" alt=""></button>
+<button data-name="paperclip" aria-label="View Paperclip"><img src="icons/paperclip.svg" alt=""></button>
+<button data-name="rocket" aria-label="View Rocket"><img src="icons/rocket.svg" alt=""></button>
+</div></section>
+<section id="collection" aria-labelledby="collection-title">
+<div class="section-title"><h2 id="collection-title">Collection</h2><span id="count" role="status"></span></div>
+<div class="toolbar"><label class="search"><span aria-hidden="true">⌕</span><input type="search" id="query" aria-label="Search icons" placeholder="Find an icon or action"></label>
+<fieldset><legend>Preview size</legend><div id="sizes"><button aria-pressed="false">24</button><button aria-pressed="true">40</button><button aria-pressed="false">64</button></div></fieldset></div>
+<div class="grid" id="grid"></div><p id="empty" hidden>No matching icons. Try a different name or action.</p>
+</section></main>
+<dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="Close icon details">×</button>
+<div class="preview"><img id="large" alt=""></div><section><h2 id="detail-title"></h2><a id="download" class="primary" download>Download SVG ↓</a>
+<h3>React</h3><pre><code id="snippet"></code></pre><button id="copy">Copy example</button><span id="feedback" role="status"></span></section></dialog>
+<script src="gallery/catalog.js"></script><script src="gallery/app.js"></script></body></html>

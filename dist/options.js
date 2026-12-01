@@ -1,0 +1,19 @@
+// Generated from icons/options.svg
+import { createElement as h, useId } from "react";
+
+export function Options({ size = 24, title, ...props } = {}) {
+  const id = useId();
+  const named = Boolean(title || props["aria-label"] || props["aria-labelledby"]);
+  return h("svg", {
+    xmlns: "http://www.w3.org/2000/svg", viewBox: "0 0 24 24", width: size, height: size,
+    focusable: false, role: named ? "img" : undefined, "aria-hidden": named ? undefined : true,
+    "aria-labelledby": title && !props["aria-label"] ? id + "-title" : undefined, ...props
+  },
+    title ? h("title", { id: id + "-title" }, title) : null,
+    h("defs", null, h("linearGradient", {"id": id + "-knick-options-graphite", "gradientUnits": "userSpaceOnUse", "x1": "9", "y1": "2", "x2": "13", "y2": "21"}, h("stop", {"offset": "0", "stopColor": "#757579", "stopOpacity": "1"}), h("stop", {"offset": "0.38", "stopColor": "#46464a", "stopOpacity": "1"}), h("stop", {"offset": "1", "stopColor": "#171719", "stopOpacity": "1"})), h("linearGradient", {"id": id + "-knick-options-frost", "gradientUnits": "userSpaceOnUse", "x1": "8", "y1": "3", "x2": "13", "y2": "22"}, h("stop", {"offset": "0", "stopColor": "#eaeaec", "stopOpacity": "0.78"}), h("stop", {"offset": "0.32", "stopColor": "#e1e1e4", "stopOpacity": "0.74"}), h("stop", {"offset": "0.72", "stopColor": "#c9c9cd", "stopOpacity": "0.72"}), h("stop", {"offset": "1", "stopColor": "#a9a9af", "stopOpacity": "0.77"})), h("linearGradient", {"id": id + "-knick-options-edge", "gradientUnits": "userSpaceOnUse", "x1": "8", "y1": "2", "x2": "15", "y2": "22"}, h("stop", {"offset": "0", "stopColor": "#ffffff", "stopOpacity": "0.94"}), h("stop", {"offset": "0.42", "stopColor": "#ffffff", "stopOpacity": "0.66"}), h("stop", {"offset": "0.78", "stopColor": "#ffffff", "stopOpacity": "0.12"}), h("stop", {"offset": "1", "stopColor": "#5e5e68", "stopOpacity": "0.18"})), h("path", {"id": id + "-knick-options-window", "d": "M5.19 7.25a3.08 3.08 0 1 0 6.16 0a3.08 3.08 0 1 0 -6.16 0ZM12.42 16.65a3.08 3.08 0 1 0 6.16 0a3.08 3.08 0 1 0 -6.16 0Z", "fillRule": "nonzero", "clipRule": "nonzero"}), h("clipPath", {"id": id + "-knick-options-inside"}, h("use", {"href": "#" + id + "-knick-options-window"})), h("mask", {"id": id + "-knick-options-outside", "maskUnits": "userSpaceOnUse", "x": "0", "y": "0", "width": "24", "height": "24"}, h("rect", {"width": "24", "height": "24", "fill": "white"}), h("use", {"href": "#" + id + "-knick-options-window", "fill": "black"})), h("filter", {"id": id + "-knick-options-diffuse", "filterUnits": "userSpaceOnUse", "x": "-4", "y": "-4", "width": "32", "height": "32", "colorInterpolationFilters": "sRGB"}, h("feGaussianBlur", {"stdDeviation": "1.17"})), h("g", {"id": id + "-knick-options-rear"}, h("path", {"d": "M3.15 7.25h17.7M3.15 16.65h17.7", "fill": "none", "stroke": "#929297", "strokeWidth": "2.33", "strokeLinecap": "round", "strokeLinejoin": "round"}), h("path", {"d": "M3.15 7.25h17.7M3.15 16.65h17.7", "fill": "none", "stroke": "url(#" + id + "-knick-options-graphite)", "strokeWidth": "2.12", "strokeLinecap": "round", "strokeLinejoin": "round"}))),
+    h("g", {"mask": "url(#" + id + "-knick-options-outside)"}, h("use", {"href": "#" + id + "-knick-options-rear"})),
+    h("g", {"clipPath": "url(#" + id + "-knick-options-inside)"}, h("g", {"filter": "url(#" + id + "-knick-options-diffuse)", "transform": "translate(.12 .36)"}, h("use", {"href": "#" + id + "-knick-options-rear"})), h("use", {"href": "#" + id + "-knick-options-window", "fill": "url(#" + id + "-knick-options-frost)"}), h("use", {"href": "#" + id + "-knick-options-window", "fill": "none", "stroke": "url(#" + id + "-knick-options-edge)", "strokeWidth": "0.95"})),
+    h("circle", {"cx": "8.27", "cy": "7.25", "r": "0.85", "fill": "url(#" + id + "-knick-options-graphite)"}),
+    h("circle", {"cx": "15.5", "cy": "16.65", "r": "0.85", "fill": "url(#" + id + "-knick-options-graphite)"})
+  );
+}

@@ -1,0 +1,17 @@
+// Generated from icons/more.svg
+import { createElement as h, useId } from "react";
+
+export function More({ size = 24, title, ...props } = {}) {
+  const id = useId();
+  const named = Boolean(title || props["aria-label"] || props["aria-labelledby"]);
+  return h("svg", {
+    xmlns: "http://www.w3.org/2000/svg", viewBox: "0 0 24 24", width: size, height: size,
+    focusable: false, role: named ? "img" : undefined, "aria-hidden": named ? undefined : true,
+    "aria-labelledby": title && !props["aria-label"] ? id + "-title" : undefined, ...props
+  },
+    title ? h("title", { id: id + "-title" }, title) : null,
+    h("defs", null, h("linearGradient", {"id": id + "-knick-more-graphite", "gradientUnits": "userSpaceOnUse", "x1": "9", "y1": "2", "x2": "13", "y2": "21"}, h("stop", {"offset": "0", "stopColor": "#757579", "stopOpacity": "1"}), h("stop", {"offset": "0.38", "stopColor": "#46464a", "stopOpacity": "1"}), h("stop", {"offset": "1", "stopColor": "#171719", "stopOpacity": "1"})), h("linearGradient", {"id": id + "-knick-more-frost", "gradientUnits": "userSpaceOnUse", "x1": "8", "y1": "3", "x2": "13", "y2": "22"}, h("stop", {"offset": "0", "stopColor": "#eaeaec", "stopOpacity": "0.78"}), h("stop", {"offset": "0.32", "stopColor": "#e1e1e4", "stopOpacity": "0.74"}), h("stop", {"offset": "0.72", "stopColor": "#c9c9cd", "stopOpacity": "0.72"}), h("stop", {"offset": "1", "stopColor": "#a9a9af", "stopOpacity": "0.77"})), h("linearGradient", {"id": id + "-knick-more-edge", "gradientUnits": "userSpaceOnUse", "x1": "8", "y1": "2", "x2": "15", "y2": "22"}, h("stop", {"offset": "0", "stopColor": "#ffffff", "stopOpacity": "0.94"}), h("stop", {"offset": "0.42", "stopColor": "#ffffff", "stopOpacity": "0.66"}), h("stop", {"offset": "0.78", "stopColor": "#ffffff", "stopOpacity": "0.12"}), h("stop", {"offset": "1", "stopColor": "#5e5e68", "stopOpacity": "0.18"})), h("path", {"id": id + "-knick-more-window", "d": "M9.6 12a2.4 2.4 0 1 0 4.8 0a2.4 2.4 0 1 0 -4.8 0Z", "fillRule": "nonzero", "clipRule": "nonzero"}), h("clipPath", {"id": id + "-knick-more-inside"}, h("use", {"href": "#" + id + "-knick-more-window"})), h("mask", {"id": id + "-knick-more-outside", "maskUnits": "userSpaceOnUse", "x": "0", "y": "0", "width": "24", "height": "24"}, h("rect", {"width": "24", "height": "24", "fill": "white"}), h("use", {"href": "#" + id + "-knick-more-window", "fill": "black"})), h("filter", {"id": id + "-knick-more-diffuse", "filterUnits": "userSpaceOnUse", "x": "-4", "y": "-4", "width": "32", "height": "32", "colorInterpolationFilters": "sRGB"}, h("feGaussianBlur", {"stdDeviation": "1.17"})), h("g", {"id": id + "-knick-more-rear"}, h("circle", {"cx": "4.1", "cy": "12", "r": "2.28", "fill": "url(#" + id + "-knick-more-graphite)"}), h("circle", {"cx": "19.9", "cy": "12", "r": "2.28", "fill": "url(#" + id + "-knick-more-graphite)"}), h("circle", {"cx": "12", "cy": "12.5", "r": "1.9", "fill": "url(#" + id + "-knick-more-graphite)"}))),
+    h("g", {"mask": "url(#" + id + "-knick-more-outside)"}, h("use", {"href": "#" + id + "-knick-more-rear"})),
+    h("g", {"clipPath": "url(#" + id + "-knick-more-inside)"}, h("g", {"filter": "url(#" + id + "-knick-more-diffuse)", "transform": "translate(.12 .36)"}, h("use", {"href": "#" + id + "-knick-more-rear"})), h("use", {"href": "#" + id + "-knick-more-window", "fill": "url(#" + id + "-knick-more-frost)"}), h("use", {"href": "#" + id + "-knick-more-window", "fill": "none", "stroke": "url(#" + id + "-knick-more-edge)", "strokeWidth": "0.95"}))
+  );
+}
