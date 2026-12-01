@@ -37,6 +37,15 @@ The ES module exports one component per icon, with TypeScript declarations. Comp
 
 ## Maintaining the collection
 
-Use Python 3.9+ and Node.js with npm to rebuild. The SVGs in `icons/` are the source of truth. Add a standalone drawing with its MIT metadata and kebab-case filename, then add its search terms to `keywords.json`. Run `npm run build` to regenerate the React modules, type declarations and gallery index. Build outputs are included so consumers can install the tarball with npm alone.
+Use Python 3.9+ and Node.js with npm to rebuild. The SVGs in `icons/` are the source of truth. Add a standalone drawing with its MIT metadata and kebab-case filename, then add its search terms to `keywords.json`. Run `npm run build` (or `python3 scripts/build.py`) to regenerate the React modules, type declarations and gallery index. Build outputs are included so consumers can install the tarball with npm alone.
+
+Confirm the generated files and keywords are current, and lint names and SVG metadata, before you open a pull request:
+
+```sh
+python3 scripts/build.py --check
+python3 scripts/lint.py
+```
+
+`npm run check` and `npm run lint` run the same commands. Add `--json` for a machine-readable report, or `--dry-run` on the build script as an alias of `--check`. A GitHub Actions workflow for these checks is pending (needs a `workflow` token scope). See [CONTRIBUTING.md](CONTRIBUTING.md) for the lint rules and the allowlist.
 
 The gallery uses relative paths and works offline. To host it, serve `index.html`, `gallery/`, `icons/` and `LICENSE` together.
