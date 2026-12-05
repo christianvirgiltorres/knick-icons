@@ -13,6 +13,11 @@ let current = null;
 let variant = "";
 const stillMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+function originalSrc(icon, still) {
+  const fragment = still && icon.svg.includes("data-knick-motion") ? "#knick-" + icon.name + "-still" : "";
+  return "icons/" + icon.name + ".svg" + fragment;
+}
+
 function renderDetail() {
   const icon = current;
   const download = document.querySelector("#download");
@@ -20,7 +25,7 @@ function renderDetail() {
     button.setAttribute("aria-pressed", String(button.dataset.variant === variant));
   }
   if (!variant) {
-    document.querySelector("#large").src = "icons/" + icon.name + ".svg";
+    document.querySelector("#large").src = originalSrc(icon, stillMotion.matches);
     // A blob also downloads when the gallery is opened directly from disk.
     download.href = URL.createObjectURL(new Blob([icon.svg], { type: "image/svg+xml" }));
     download.download = icon.name + ".svg";
@@ -61,7 +66,7 @@ function renderCollection() {
     const img = document.createElement("img");
     tile.className = "tile";
     glyph.className = "glyph";
-    img.src = "icons/" + icon.name + ".svg";
+    img.src = originalSrc(icon, true);
     img.alt = "";
     glyph.append(img);
     tile.append(glyph, displayName(icon.name));
@@ -104,3 +109,6 @@ document.querySelector("#copy").onclick = async () => {
 };
 query.oninput = renderCollection;
 renderCollection();
+stillMotion.addEventListener("change", () => {
+  if (current && detail.open) renderDetail();
+});

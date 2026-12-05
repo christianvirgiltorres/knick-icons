@@ -143,6 +143,13 @@ def generate_glow(slug, source, variant, surface="dark", animate=True):
             f'<g class="kg-core"><use href="#{ident("window")}" filter="url(#{ident("core")})"/></g></g>'
         )
 
+    # Move intrinsic icon motion outside the glow composite so the rim and halo
+    # follow the same silhouette. Still files omit the source keyframes.
+    motion = re.search(r'<style data-knick-motion="">([\s\S]*?)</style>', source)
+    if animate and motion:
+        css += rename(motion.group(1))
+        layers = [f'<g class="{ident("motion")}">' + "".join(layers) + "</g>"]
+
     style = f"  <style>{css}</style>\n" if css else ""
     sep_defs = "\n    "
     sep_layers = "\n  "

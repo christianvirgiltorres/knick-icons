@@ -16,6 +16,7 @@ CATALOG = ROOT / "gallery" / "catalog.js"
 KEYWORDS = ROOT / "keywords.json"
 SVG = "{http://www.w3.org/2000/svg}"
 ATTRIBUTES = {
+    "class": "className",
     "stop-color": "stopColor", "stop-opacity": "stopOpacity", "stroke-width": "strokeWidth",
     "stroke-opacity": "strokeOpacity", "stroke-linecap": "strokeLinecap", "stroke-linejoin": "strokeLinejoin",
     "fill-rule": "fillRule", "clip-rule": "clipRule", "clip-path": "clipPath",
@@ -101,6 +102,8 @@ def react_element(node, ids):
         props.append(json.dumps(ATTRIBUTES.get(key, key)) + ': ' + expression)
     tag = json.dumps(node.tag.removeprefix(SVG))
     args = [tag, '{' + ', '.join(props) + '}' if props else 'null']
+    if node.tag == SVG + "style" and node.text:
+        args.append(json.dumps(node.text.strip()))
     args.extend(react_element(child, ids) for child in node)
     return 'h(' + ', '.join(args) + ')'
 
