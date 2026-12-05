@@ -69,7 +69,7 @@ def generate_glow(slug, source, variant, surface="dark", animate=True):
     license_match = re.search(r"<metadata>[\s\S]*?</metadata>", source)
     license_block = license_match.group(0) if license_match else ""
     defs_match = re.search(r"<defs>([\s\S]*?)</defs>", body)
-    defs = defs_match.group(1) if defs_match else ""
+    defs = defs_match.group(1).rstrip() if defs_match else ""
     # The visible drawing: everything after </defs>.
     drawing = body[body.find("</defs>") + len("</defs>"):].strip()
 

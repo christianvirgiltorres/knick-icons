@@ -1,6 +1,6 @@
 # Knick icons
 
-162 original static glass icons, drawn on a 24 × 24 grid, each with three optional animated glow variants. The MIT license covers the SVG artwork and code. The standalone SVGs include the license notice.
+212 original static glass icons, drawn on a 24 × 24 grid, each with three optional animated glow variants. The MIT license covers the SVG artwork and code. The standalone SVGs include the license notice.
 
 ## Browse and download
 
@@ -44,7 +44,7 @@ Every icon also comes in three generated, animated glow variants:
 - **both**: outer and inner together
 
 Each variant has a file for dark surfaces and one for light surfaces (an image cannot see the page behind it, so
-you pick), plus a still frame for visitors who prefer reduced motion. That is 12 files per icon, 1,944 in total, in
+you pick), plus a still frame for visitors who prefer reduced motion. That is 12 files per icon, 2,544 in total, in
 `glow/<variant>/<icon>[.light][.still].svg`, for example `glow/outer/heart.svg` or `glow/inner/heart.light.still.svg`.
 The glow files are drawn on a 32 × 32 box so the halo never clips; every file keeps the MIT notice.
 
