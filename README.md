@@ -2,7 +2,7 @@
 
 215 original glass icons, drawn on a 24 × 24 grid, each with three optional animated glow variants. The MIT license covers the SVG artwork and code. The standalone SVGs include the license notice.
 
-The four indeterminate loading indicators are `Loading` (a tapered sweep), `LoadingDots`, `LoadingSpokes` and `LoadingPulse`. Their standalone SVGs and React components animate when motion is enabled. For a fixed frame in an image, append the drawing’s fragment to its URL, e.g. `loading.svg#knick-loading-still`. The same convention works for each loading shape.
+The four indeterminate loading indicators are `Loading` (a tapered sweep), `LoadingDots`, `LoadingSpokes` and `LoadingPulse`. Their standalone SVGs and React components animate when motion is enabled. For a fixed frame in an image, use the matching SVG from `knick-icons/still/*.svg`, such as `knick-icons/still/loading-pulse.svg`.
 
 ## Browse and download
 

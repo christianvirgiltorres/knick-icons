@@ -32,7 +32,7 @@ SOFTWARE.</metadata>
     <g id="kg-loading-dots-rear">
       <use href="#kg-loading-dots-window" fill="url(#kg-loading-dots-metal)"/>
     </g>
-    <g id="kg-loading-dots-art"><g id="kg-loading-dots-still" class="kg-loading-dots-motion">
+    <g id="kg-loading-dots-art"><g class="kg-loading-dots-motion">
     <use href="#kg-loading-dots-rear"/>
   </g></g>
     <filter id="kg-loading-dots-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-loading-dots-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-loading-dots-art" filter="url(#kg-loading-dots-halo)"/></mask><radialGradient id="kg-loading-dots-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient><radialGradient id="kg-loading-dots-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#1c1c1f" stop-opacity="1"/><stop offset="1" stop-color="#1c1c1f" stop-opacity="0"/></radialGradient>

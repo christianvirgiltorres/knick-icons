@@ -23,7 +23,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-orbit{transform-box:view-box;transform-origin:12px 12px;animation:kg-orbit 6s linear infinite}@keyframes kg-orbit{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){.kg-orbit{animation:none}}
     @media (prefers-reduced-motion: no-preference) {
-      svg > .kg-loading-spokes-motion:not(:target) { transform-origin: center; transform-box: view-box; animation: kg-loading-spokes-cycle 900ms steps(10, end) infinite; }
+      svg > .kg-loading-spokes-motion { transform-origin: center; transform-box: view-box; animation: kg-loading-spokes-cycle 900ms steps(10, end) infinite; }
       @keyframes kg-loading-spokes-cycle { to { transform: rotate(1turn); } }
     }
   </style>
@@ -37,7 +37,7 @@ SOFTWARE.</metadata>
     <g id="kg-loading-spokes-rear">
       <use href="#kg-loading-spokes-window" fill="url(#kg-loading-spokes-metal)"/>
     </g>
-    <g id="kg-loading-spokes-art"><g id="kg-loading-spokes-still" class="kg-loading-spokes-motion">
+    <g id="kg-loading-spokes-art"><g class="kg-loading-spokes-motion">
     <use href="#kg-loading-spokes-rear"/>
   </g></g>
     <filter id="kg-loading-spokes-halo" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="0.5" result="d"/><feGaussianBlur in="d" stdDeviation="1.55" result="b"/><feComposite in="b" in2="SourceAlpha" operator="out" result="ring"/><feFlood flood-color="#fff"/><feComposite in2="ring" operator="in"/></filter><mask id="kg-loading-spokes-halo-mask" maskUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32"><use href="#kg-loading-spokes-art" filter="url(#kg-loading-spokes-halo)"/></mask><radialGradient id="kg-loading-spokes-glint" gradientUnits="userSpaceOnUse" cx="22" cy="12" r="10"><stop offset="0" stop-color="#111113" stop-opacity="1"/><stop offset="1" stop-color="#111113" stop-opacity="0"/></radialGradient><radialGradient id="kg-loading-spokes-shade" gradientUnits="userSpaceOnUse" cx="2" cy="12" r="8"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>

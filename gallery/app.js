@@ -14,8 +14,8 @@ let variant = "";
 const stillMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 function originalSrc(icon, still) {
-  const fragment = still && icon.svg.includes("data-knick-motion") ? "#knick-" + icon.name + "-still" : "";
-  return "icons/" + icon.name + ".svg" + fragment;
+  const dir = still && icon.svg.includes("data-knick-motion") ? "dist/still/" : "icons/";
+  return dir + icon.name + ".svg";
 }
 
 function renderDetail() {

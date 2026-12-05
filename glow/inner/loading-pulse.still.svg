@@ -32,7 +32,7 @@ SOFTWARE.</metadata>
     <g id="kg-loading-pulse-rear">
       <use href="#kg-loading-pulse-window" fill="url(#kg-loading-pulse-metal)"/>
     </g>
-    <g id="kg-loading-pulse-art"><g id="kg-loading-pulse-still" class="kg-loading-pulse-motion">
+    <g id="kg-loading-pulse-art"><g class="kg-loading-pulse-motion">
     <use href="#kg-loading-pulse-rear"/>
   </g></g>
     <clipPath id="kg-loading-pulse-glass"><use href="#kg-loading-pulse-window"/></clipPath><filter id="kg-loading-pulse-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-loading-pulse-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>

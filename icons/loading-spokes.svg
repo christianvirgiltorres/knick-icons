@@ -23,7 +23,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style data-knick-motion="">
     @media (prefers-reduced-motion: no-preference) {
-      svg > .knick-loading-spokes-motion:not(:target) { transform-origin: center; transform-box: view-box; animation: knick-loading-spokes-cycle 900ms steps(10, end) infinite; }
+      svg > .knick-loading-spokes-motion { transform-origin: center; transform-box: view-box; animation: knick-loading-spokes-cycle 900ms steps(10, end) infinite; }
       @keyframes knick-loading-spokes-cycle { to { transform: rotate(1turn); } }
     }
   </style>
@@ -38,7 +38,7 @@ SOFTWARE.</metadata>
       <use href="#knick-loading-spokes-window" fill="url(#knick-loading-spokes-metal)"/>
     </g>
   </defs>
-  <g id="knick-loading-spokes-still" class="knick-loading-spokes-motion">
+  <g class="knick-loading-spokes-motion">
     <use href="#knick-loading-spokes-rear"/>
   </g>
 </svg>

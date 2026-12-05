@@ -172,6 +172,7 @@ def generate_glow_tree(root, glow_dir):
 def generate(root, dist, catalog_path, keywords, glow_dir=None):
     dist.mkdir(exist_ok=True, parents=True)
     catalog_path.parent.mkdir(exist_ok=True, parents=True)
+    still_files = set()
     catalog = []
     declarations = ['import type { ReactElement, SVGProps } from "react";',
                     'export type IconProps = Omit<SVGProps<SVGSVGElement>, "ref" | "children" | "dangerouslySetInnerHTML"> & { size?: number | string; title?: string };']
@@ -206,7 +207,17 @@ export function {name}({{ size = 24, title, ...props }} = {{}}) {{
         (dist / f'{slug}.js').write_text(module)
         exports.append(f'export {{ {name} }} from "./{slug}.js";')
         declarations.append(f'export declare function {name}(props?: IconProps): ReactElement;')
-        catalog.append(dict(name=slug, component=name, keywords=keywords.get(slug, ''), svg=file.read_text()))
+        source = file.read_text()
+        still = re.sub(r'  <style data-knick-motion="">[\s\S]*?</style>\n', '', source)
+        if still != source:
+            target = dist / 'still' / file.name
+            target.parent.mkdir(exist_ok=True)
+            target.write_text(still)
+            still_files.add(target)
+        catalog.append(dict(name=slug, component=name, keywords=keywords.get(slug, ''), svg=source))
+    for stale in (dist / 'still').glob('*.svg'):
+        if stale not in still_files:
+            stale.unlink()
     # Prune obsolete generated icon modules when a drawing has been renamed.
     expected = {row['name']+'.js' for row in catalog} | {'index.js', 'glow.js'}
     for file in dist.glob('*.js'):

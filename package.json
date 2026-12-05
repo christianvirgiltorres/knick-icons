@@ -11,6 +11,7 @@
     ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" },
     "./glow": { "types": "./dist/glow.d.ts", "import": "./dist/glow.js" },
     "./glow/*": "./glow/*",
+    "./still/*.svg": "./dist/still/*.svg",
     "./icons/*.svg": "./icons/*.svg"
   },
   "files": ["dist", "icons", "glow", "LICENSE", "README.md", "CHANGELOG.md"],

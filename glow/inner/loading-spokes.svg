@@ -23,7 +23,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata>
   <style>.kg-core{transform-box:fill-box;transform-origin:center;animation:kg-breathe 3.6s ease-in-out infinite}.kg-rim{animation:kg-rim 3.6s ease-in-out infinite}@keyframes kg-breathe{0%,100%{opacity:.08;transform:scale(.92)}50%{opacity:0.62;transform:scale(1.03)}}@keyframes kg-rim{0%,100%{opacity:.75}50%{opacity:.2}}@media (prefers-reduced-motion:reduce){.kg-core,.kg-rim{animation:none}.kg-core{opacity:0.37}.kg-rim{opacity:.45}}
     @media (prefers-reduced-motion: no-preference) {
-      svg > .kg-loading-spokes-motion:not(:target) { transform-origin: center; transform-box: view-box; animation: kg-loading-spokes-cycle 900ms steps(10, end) infinite; }
+      svg > .kg-loading-spokes-motion { transform-origin: center; transform-box: view-box; animation: kg-loading-spokes-cycle 900ms steps(10, end) infinite; }
       @keyframes kg-loading-spokes-cycle { to { transform: rotate(1turn); } }
     }
   </style>
@@ -37,7 +37,7 @@ SOFTWARE.</metadata>
     <g id="kg-loading-spokes-rear">
       <use href="#kg-loading-spokes-window" fill="url(#kg-loading-spokes-metal)"/>
     </g>
-    <g id="kg-loading-spokes-art"><g id="kg-loading-spokes-still" class="kg-loading-spokes-motion">
+    <g id="kg-loading-spokes-art"><g class="kg-loading-spokes-motion">
     <use href="#kg-loading-spokes-rear"/>
   </g></g>
     <clipPath id="kg-loading-spokes-glass"><use href="#kg-loading-spokes-window"/></clipPath><filter id="kg-loading-spokes-core" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="2.2" result="b"/><feComposite in="b" in2="SourceAlpha" operator="in" result="c"/><feFlood flood-color="#ffffff"/><feComposite in2="c" operator="in"/></filter><filter id="kg-loading-spokes-rim" filterUnits="userSpaceOnUse" x="-4" y="-4" width="32" height="32" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="e"/><feFlood flood-color="#141416"/><feComposite in2="e" operator="in"/></filter>
