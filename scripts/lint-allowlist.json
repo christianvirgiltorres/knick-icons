@@ -18,7 +18,6 @@
     },
     {
       "rule": "incomplete-pair",
-      "slug": "toggle-left",
       "reason": "No toggle-right partner yet. Add it when the toggle set is completed."
     },
     {
