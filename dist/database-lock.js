@@ -1,0 +1,16 @@
+// Generated from icons/database-lock.svg
+import { createElement as h, useId } from "react";
+
+export function DatabaseLock({ size = 24, title, ...props } = {}) {
+  const id = useId();
+  const named = Boolean(title || props["aria-label"] || props["aria-labelledby"]);
+  return h("svg", {
+    xmlns: "http://www.w3.org/2000/svg", viewBox: "0 0 24 24", width: size, height: size,
+    focusable: false, role: named ? "img" : undefined, "aria-hidden": named ? undefined : true,
+    "aria-labelledby": title && !props["aria-label"] ? id + "-title" : undefined, ...props
+  },
+    title ? h("title", { id: id + "-title" }, title) : null,
+    h("defs", null, h("linearGradient", {"id": id + "-knick-database-lock-smoke", "gradientUnits": "userSpaceOnUse", "x1": "6", "y1": "3", "x2": "17", "y2": "21"}, h("stop", {"offset": "0", "stopColor": "#a9a9b4"}), h("stop", {"offset": ".5", "stopColor": "#777784"}), h("stop", {"offset": "1", "stopColor": "#4e4e58"})), h("linearGradient", {"id": id + "-knick-database-lock-metal", "gradientUnits": "userSpaceOnUse", "x1": "6", "y1": "3", "x2": "17", "y2": "21"}, h("stop", {"offset": "0", "stopColor": "#c4c4cb"}), h("stop", {"offset": ".5", "stopColor": "#8f8f9a"}), h("stop", {"offset": "1", "stopColor": "#585863"})), h("path", {"id": id + "-knick-database-lock-window", "d": "M4.45 11.62Q4.28 11.43 4.02 11.43Q3.84 11.42 3.7 11.5V7.69Q6.04 10.05 12 10.05Q17.96 10.05 20.3 7.69V13.08C19.52 12.62 18.62 12.36 17.65 12.36C14.76 12.36 12.41 14.71 12.41 17.6C12.41 19.1 13.04 20.46 14.05 21.41C13.4 21.47 12.72 21.5 12 21.5C7.2 21.5 3.7 20.15 3.7 17.7V12.64Q6.18 15.1 11.2 15.1Q11.46 15.09 11.64 14.91Q11.82 14.73 11.82 14.47Q11.82 14.21 11.64 14.03Q11.46 13.85 11.2 13.85Q6.55 13.85 4.45 11.62ZM3.7 6.2C3.7 3.55 8.1 2.4 12 2.4C15.9 2.4 20.3 3.55 20.3 6.2V6.55Q20.15 6.47 19.97 6.48Q19.71 6.49 19.54 6.68Q17.62 8.8 12 8.8Q6.38 8.8 4.46 6.68Q4.29 6.49 4.03 6.48Q3.85 6.47 3.7 6.55Z"}), h("g", {"id": id + "-knick-database-lock-rear"}, h("path", {"d": "M4.45 11.62Q4.28 11.43 4.02 11.43Q3.84 11.42 3.7 11.5V7.69Q6.04 10.05 12 10.05Q17.96 10.05 20.3 7.69V13.08C19.52 12.62 18.62 12.36 17.65 12.36C14.76 12.36 12.41 14.71 12.41 17.6C12.41 19.1 13.04 20.46 14.05 21.41C13.4 21.47 12.72 21.5 12 21.5C7.2 21.5 3.7 20.15 3.7 17.7V12.64Q6.18 15.1 11.2 15.1Q11.46 15.09 11.64 14.91Q11.82 14.73 11.82 14.47Q11.82 14.21 11.64 14.03Q11.46 13.85 11.2 13.85Q6.55 13.85 4.45 11.62ZM3.7 6.2C3.7 3.55 8.1 2.4 12 2.4C15.9 2.4 20.3 3.55 20.3 6.2V6.55Q20.15 6.47 19.97 6.48Q19.71 6.49 19.54 6.68Q17.62 8.8 12 8.8Q6.38 8.8 4.46 6.68Q4.29 6.49 4.03 6.48Q3.85 6.47 3.7 6.55Z", "fill": "url(#" + id + "-knick-database-lock-smoke)"}), h("path", {"d": "M13.9 17.72C13.9 15.62 15.6 13.92 17.7 13.92C19.8 13.92 21.5 15.62 21.5 17.72C21.5 19.82 19.8 21.52 17.7 21.52C15.6 21.52 13.9 19.82 13.9 17.72ZM19.4 17.31V16.52Q19.4 15.67 18.98 15.25Q18.55 14.82 17.7 14.82Q17 14.82 16.5 15.32Q16 15.82 16 16.52V17.31Q15.65 17.42 15.65 17.88V19.56Q15.65 20.17 16.26 20.17H19.14Q19.75 20.17 19.75 19.56V17.88Q19.75 17.42 19.4 17.31ZM16.9 17.27V16.52Q16.9 16.19 17.13 15.95Q17.37 15.72 17.7 15.72Q18.1 15.72 18.3 15.92Q18.5 16.12 18.5 16.52V17.27Z", "fill": "url(#" + id + "-knick-database-lock-metal)"}))),
+    h("use", {"href": "#" + id + "-knick-database-lock-rear"})
+  );
+}

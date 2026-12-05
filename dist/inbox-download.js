@@ -1,0 +1,16 @@
+// Generated from icons/inbox-download.svg
+import { createElement as h, useId } from "react";
+
+export function InboxDownload({ size = 24, title, ...props } = {}) {
+  const id = useId();
+  const named = Boolean(title || props["aria-label"] || props["aria-labelledby"]);
+  return h("svg", {
+    xmlns: "http://www.w3.org/2000/svg", viewBox: "0 0 24 24", width: size, height: size,
+    focusable: false, role: named ? "img" : undefined, "aria-hidden": named ? undefined : true,
+    "aria-labelledby": title && !props["aria-label"] ? id + "-title" : undefined, ...props
+  },
+    title ? h("title", { id: id + "-title" }, title) : null,
+    h("defs", null, h("linearGradient", {"id": id + "-knick-inbox-download-smoke", "gradientUnits": "userSpaceOnUse", "x1": "6", "y1": "3", "x2": "17", "y2": "21"}, h("stop", {"offset": "0", "stopColor": "#a9a9b4"}), h("stop", {"offset": ".5", "stopColor": "#777784"}), h("stop", {"offset": "1", "stopColor": "#4e4e58"})), h("linearGradient", {"id": id + "-knick-inbox-download-metal", "gradientUnits": "userSpaceOnUse", "x1": "6", "y1": "3", "x2": "17", "y2": "21"}, h("stop", {"offset": "0", "stopColor": "#c4c4cb"}), h("stop", {"offset": ".5", "stopColor": "#8f8f9a"}), h("stop", {"offset": "1", "stopColor": "#585863"})), h("path", {"id": id + "-knick-inbox-download-window", "d": "M16.2 8.32H18.2Q18.68 8.32 18.92 8.74L21.64 13.5Q21.72 13.61 21.75 13.74Q21.78 13.87 21.78 14V19.3Q21.78 21.18 19.9 21.18H4.1Q2.22 21.18 2.22 19.3V14Q2.22 13.87 2.25 13.74Q2.28 13.61 2.36 13.5L5.08 8.74Q5.32 8.32 5.8 8.32H7.8Q8.14 8.32 8.38 8.57Q8.62 8.81 8.62 9.15Q8.62 9.49 8.38 9.73Q8.14 9.97 7.8 9.97H6.28L4.47 13.12H8.2Q8.66 13.12 8.9 13.52L10.26 15.71H13.74L15.1 13.52Q15.34 13.12 15.8 13.12H19.53L17.72 9.97H16.2Q15.86 9.97 15.62 9.73Q15.38 9.49 15.38 9.15Q15.38 8.81 15.62 8.57Q15.86 8.32 16.2 8.32ZM3.88 14.77V19.3Q3.88 19.52 4.1 19.52H19.9Q20.12 19.52 20.12 19.3V14.77H16.26L14.9 16.96Q14.66 17.36 14.2 17.36H9.8Q9.34 17.36 9.1 16.96L7.74 14.77H3.88Z"}), h("g", {"id": id + "-knick-inbox-download-rear"}, h("path", {"d": "M16.2 8.32H18.2Q18.68 8.32 18.92 8.74L21.64 13.5Q21.72 13.61 21.75 13.74Q21.78 13.87 21.78 14V19.3Q21.78 21.18 19.9 21.18H4.1Q2.22 21.18 2.22 19.3V14Q2.22 13.87 2.25 13.74Q2.28 13.61 2.36 13.5L5.08 8.74Q5.32 8.32 5.8 8.32H7.8Q8.14 8.32 8.38 8.57Q8.62 8.81 8.62 9.15Q8.62 9.49 8.38 9.73Q8.14 9.97 7.8 9.97H6.28L4.47 13.12H8.2Q8.66 13.12 8.9 13.52L10.26 15.71H13.74L15.1 13.52Q15.34 13.12 15.8 13.12H19.53L17.72 9.97H16.2Q15.86 9.97 15.62 9.73Q15.38 9.49 15.38 9.15Q15.38 8.81 15.62 8.57Q15.86 8.32 16.2 8.32ZM3.88 14.77V19.3Q3.88 19.52 4.1 19.52H19.9Q20.12 19.52 20.12 19.3V14.77H16.26L14.9 16.96Q14.66 17.36 14.2 17.36H9.8Q9.34 17.36 9.1 16.96L7.74 14.77H3.88Z", "fill": "url(#" + id + "-knick-inbox-download-smoke)"}), h("path", {"d": "M12.86 4.15V10.47L13.99 9.34Q14.24 9.09 14.6 9.09Q14.96 9.09 15.21 9.34Q15.46 9.59 15.46 9.95Q15.46 10.31 15.21 10.56L12.61 13.16Q12.36 13.41 12 13.41Q11.64 13.41 11.39 13.16L8.79 10.56Q8.54 10.31 8.54 9.95Q8.54 9.59 8.79 9.34Q9.04 9.09 9.4 9.09Q9.76 9.09 10.01 9.34L11.14 10.47V4.15Q11.14 3.79 11.39 3.54Q11.64 3.29 12 3.29Q12.36 3.29 12.61 3.54Q12.86 3.79 12.86 4.15Z", "fill": "url(#" + id + "-knick-inbox-download-metal)"}))),
+    h("use", {"href": "#" + id + "-knick-inbox-download-rear"})
+  );
+}
