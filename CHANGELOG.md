@@ -2,6 +2,7 @@
 
 ## 0.3.0 (unreleased, proposed)
 
+- Added six audio controls, including a microphone and its muted state, previous and next track, repeat, and shuffle.
 - Added 100 original icons for programming, layout, documents, access, messaging, analytics, commerce and scheduling. The collection now has 339 icons and 4,068 glow SVGs.
 
 - Added 24 developer icons, including Git Fork, Pipeline, Diff, Markdown, and Test Tube. The library now includes 239 icons and 2,868 glow SVGs.

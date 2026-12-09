@@ -1,6 +1,6 @@
 # Knick icons
 
-339 original glass icons, drawn on a 24 × 24 grid, each with three optional animated glow variants. The MIT license covers the SVG artwork and code. The standalone SVGs include the license notice.
+345 original glass icons, drawn on a 24 × 24 grid, each with three optional animated glow variants. The MIT license covers the SVG artwork and code. The standalone SVGs include the license notice.
 
 The four indeterminate loading indicators are `Loading` (a tapered sweep), `LoadingDots`, `LoadingSpokes` and `LoadingPulse`. Their standalone SVGs and React components animate when motion is enabled. For a fixed frame in an image, use the matching SVG from `knick-icons/still/*.svg`, such as `knick-icons/still/loading-pulse.svg`.
 
@@ -46,7 +46,7 @@ Every icon also comes in three generated, animated glow variants:
 - **both**: outer and inner together
 
 Each variant has a file for dark surfaces and one for light surfaces (an image cannot see the page behind it, so
-you pick), plus a still frame for visitors who prefer reduced motion. That is 12 files per icon, 4,068 in total, in
+you pick), plus a still frame for visitors who prefer reduced motion. That is 12 files per icon, 4,140 in total, in
 `glow/<variant>/<icon>[.light][.still].svg`, for example `glow/outer/heart.svg` or `glow/inner/heart.light.still.svg`.
 The glow files are drawn on a 32 × 32 box so the halo never clips; every file keeps the MIT notice.
 
