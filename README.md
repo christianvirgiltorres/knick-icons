@@ -4,6 +4,10 @@
 
 The four indeterminate loading indicators are `Loading` (a tapered sweep), `LoadingDots`, `LoadingSpokes` and `LoadingPulse`. Their standalone SVGs and React components animate when motion is enabled. For a fixed frame in an image, use the matching SVG from `knick-icons/still/*.svg`, such as `knick-icons/still/loading-pulse.svg`.
 
+## Ember
+
+[Browse and adjust Ember](https://knick-icons.vercel.app/ember) or use the 300 standalone SVGs in [ember/](ember/). The optional second tone follows individual shapes. Set the ink and bloom colors, lighten the ink, and adjust bloom strength before copying an SVG or downloading the set. Each file includes its MIT notice.
+
 ## Browse and download
 
 Browse the [live gallery](https://christianvirgiltorres.github.io/knick-icons/), or open `index.html` from this repository in a browser. Search by name or use, select an icon and choose **Download SVG**. You can also copy any file from `icons/` directly into your project.

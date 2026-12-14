@@ -12,9 +12,10 @@
     "./glow": { "types": "./dist/glow.d.ts", "import": "./dist/glow.js" },
     "./glow/*": "./glow/*",
     "./still/*.svg": "./dist/still/*.svg",
+    "./ember/*.svg": "./ember/*.svg",
     "./icons/*.svg": "./icons/*.svg"
   },
-  "files": ["dist", "icons", "glow", "LICENSE", "README.md", "CHANGELOG.md"],
+  "files": ["dist", "icons", "ember", "glow", "LICENSE", "README.md", "CHANGELOG.md"],
   "peerDependencies": { "react": "^18.0.0 || ^19.0.0" },
   "scripts": {
     "build": "python3 scripts/build.py",

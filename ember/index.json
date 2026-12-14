@@ -1,0 +1,1202 @@
+[
+  {
+    "name": "bar-chart",
+    "family": "First edition"
+  },
+  {
+    "name": "search",
+    "family": "First edition"
+  },
+  {
+    "name": "star",
+    "family": "First edition"
+  },
+  {
+    "name": "heart",
+    "family": "First edition"
+  },
+  {
+    "name": "dismiss",
+    "family": "First edition"
+  },
+  {
+    "name": "wi-fi",
+    "family": "First edition"
+  },
+  {
+    "name": "fan",
+    "family": "First edition"
+  },
+  {
+    "name": "bell",
+    "family": "First edition"
+  },
+  {
+    "name": "loading-spokes",
+    "family": "First edition"
+  },
+  {
+    "name": "play",
+    "family": "First edition"
+  },
+  {
+    "name": "home",
+    "family": "Essentials"
+  },
+  {
+    "name": "add",
+    "family": "Essentials"
+  },
+  {
+    "name": "checkmark",
+    "family": "Essentials"
+  },
+  {
+    "name": "menu",
+    "family": "Essentials"
+  },
+  {
+    "name": "more",
+    "family": "Essentials"
+  },
+  {
+    "name": "bookmark",
+    "family": "Essentials"
+  },
+  {
+    "name": "edit",
+    "family": "Essentials"
+  },
+  {
+    "name": "delete",
+    "family": "Essentials"
+  },
+  {
+    "name": "share",
+    "family": "Essentials"
+  },
+  {
+    "name": "settings",
+    "family": "Essentials"
+  },
+  {
+    "name": "arrow-left",
+    "family": "Navigation"
+  },
+  {
+    "name": "arrow-right",
+    "family": "Navigation"
+  },
+  {
+    "name": "arrow-up",
+    "family": "Navigation"
+  },
+  {
+    "name": "arrow-down",
+    "family": "Navigation"
+  },
+  {
+    "name": "arrow-undo",
+    "family": "Navigation"
+  },
+  {
+    "name": "arrow-redo",
+    "family": "Navigation"
+  },
+  {
+    "name": "chevron-down",
+    "family": "Navigation"
+  },
+  {
+    "name": "arrow-sync",
+    "family": "Navigation"
+  },
+  {
+    "name": "download",
+    "family": "Navigation"
+  },
+  {
+    "name": "upload",
+    "family": "Navigation"
+  },
+  {
+    "name": "pause",
+    "family": "Sound & video"
+  },
+  {
+    "name": "record",
+    "family": "Sound & video"
+  },
+  {
+    "name": "fast-forward",
+    "family": "Sound & video"
+  },
+  {
+    "name": "rewind",
+    "family": "Sound & video"
+  },
+  {
+    "name": "next-track",
+    "family": "Sound & video"
+  },
+  {
+    "name": "volume",
+    "family": "Sound & video"
+  },
+  {
+    "name": "headphones",
+    "family": "Sound & video"
+  },
+  {
+    "name": "microphone",
+    "family": "Sound & video"
+  },
+  {
+    "name": "music-notes",
+    "family": "Sound & video"
+  },
+  {
+    "name": "camera",
+    "family": "Sound & video"
+  },
+  {
+    "name": "person",
+    "family": "Conversation"
+  },
+  {
+    "name": "people",
+    "family": "Conversation"
+  },
+  {
+    "name": "user-add",
+    "family": "Conversation"
+  },
+  {
+    "name": "contact-card",
+    "family": "Conversation"
+  },
+  {
+    "name": "mail",
+    "family": "Conversation"
+  },
+  {
+    "name": "mail-open",
+    "family": "Conversation"
+  },
+  {
+    "name": "send",
+    "family": "Conversation"
+  },
+  {
+    "name": "message-dots",
+    "family": "Conversation"
+  },
+  {
+    "name": "phone",
+    "family": "Conversation"
+  },
+  {
+    "name": "smile",
+    "family": "Conversation"
+  },
+  {
+    "name": "folder",
+    "family": "Workspace"
+  },
+  {
+    "name": "folder-open",
+    "family": "Workspace"
+  },
+  {
+    "name": "file-text",
+    "family": "Workspace"
+  },
+  {
+    "name": "book-open",
+    "family": "Workspace"
+  },
+  {
+    "name": "calendar",
+    "family": "Workspace"
+  },
+  {
+    "name": "clock",
+    "family": "Workspace"
+  },
+  {
+    "name": "clipboard",
+    "family": "Workspace"
+  },
+  {
+    "name": "copy",
+    "family": "Workspace"
+  },
+  {
+    "name": "archive",
+    "family": "Workspace"
+  },
+  {
+    "name": "briefcase",
+    "family": "Workspace"
+  },
+  {
+    "name": "lock",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "unlock",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "key",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "shield-check",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "eye",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "fingerprint",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "power",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "info-circle",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "warning",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "success-circle",
+    "family": "Privacy & status"
+  },
+  {
+    "name": "grid",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "rows",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "columns",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "sliders",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "filter",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "command",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "terminal",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "code",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "mouse-pointer",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "maximize",
+    "family": "Tools & layout"
+  },
+  {
+    "name": "leaf",
+    "family": "Life & weather"
+  },
+  {
+    "name": "drop",
+    "family": "Life & weather"
+  },
+  {
+    "name": "moon",
+    "family": "Life & weather"
+  },
+  {
+    "name": "cloud",
+    "family": "Life & weather"
+  },
+  {
+    "name": "umbrella",
+    "family": "Life & weather"
+  },
+  {
+    "name": "flash",
+    "family": "Life & weather"
+  },
+  {
+    "name": "campfire",
+    "family": "Life & weather"
+  },
+  {
+    "name": "ice-cream",
+    "family": "Life & weather"
+  },
+  {
+    "name": "gift",
+    "family": "Life & weather"
+  },
+  {
+    "name": "balloon",
+    "family": "Life & weather"
+  },
+  {
+    "name": "pin",
+    "family": "Travel & places"
+  },
+  {
+    "name": "building",
+    "family": "Travel & places"
+  },
+  {
+    "name": "airplane",
+    "family": "Travel & places"
+  },
+  {
+    "name": "sailboat",
+    "family": "Travel & places"
+  },
+  {
+    "name": "map",
+    "family": "Travel & places"
+  },
+  {
+    "name": "route",
+    "family": "Travel & places"
+  },
+  {
+    "name": "rocket",
+    "family": "Travel & places"
+  },
+  {
+    "name": "anchor",
+    "family": "Travel & places"
+  },
+  {
+    "name": "earth",
+    "family": "Travel & places"
+  },
+  {
+    "name": "parachute",
+    "family": "Travel & places"
+  },
+  {
+    "name": "chevron-left",
+    "family": "App actions"
+  },
+  {
+    "name": "chevron-right",
+    "family": "App actions"
+  },
+  {
+    "name": "chevron-up",
+    "family": "App actions"
+  },
+  {
+    "name": "subtract",
+    "family": "App actions"
+  },
+  {
+    "name": "refresh",
+    "family": "App actions"
+  },
+  {
+    "name": "link",
+    "family": "App actions"
+  },
+  {
+    "name": "external-link",
+    "family": "App actions"
+  },
+  {
+    "name": "zoom-in",
+    "family": "App actions"
+  },
+  {
+    "name": "zoom-out",
+    "family": "App actions"
+  },
+  {
+    "name": "minimize",
+    "family": "App actions"
+  },
+  {
+    "name": "checkbox",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "checkbox-checked",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "radio-empty",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "radio-selected",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "toggle-off",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "toggle-on",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "grip-vertical",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "sort",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "more-vertical",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "help",
+    "family": "Forms & inputs"
+  },
+  {
+    "name": "dashboard",
+    "family": "Views & layout"
+  },
+  {
+    "name": "list-view",
+    "family": "Views & layout"
+  },
+  {
+    "name": "table",
+    "family": "Views & layout"
+  },
+  {
+    "name": "left-sidebar",
+    "family": "Views & layout"
+  },
+  {
+    "name": "bottom-panel",
+    "family": "Views & layout"
+  },
+  {
+    "name": "split-view",
+    "family": "Views & layout"
+  },
+  {
+    "name": "browser",
+    "family": "Views & layout"
+  },
+  {
+    "name": "windows",
+    "family": "Views & layout"
+  },
+  {
+    "name": "monitor",
+    "family": "Views & layout"
+  },
+  {
+    "name": "laptop",
+    "family": "Views & layout"
+  },
+  {
+    "name": "bold",
+    "family": "Text editing"
+  },
+  {
+    "name": "italic",
+    "family": "Text editing"
+  },
+  {
+    "name": "underline",
+    "family": "Text editing"
+  },
+  {
+    "name": "strikethrough",
+    "family": "Text editing"
+  },
+  {
+    "name": "align-left",
+    "family": "Text editing"
+  },
+  {
+    "name": "align-center",
+    "family": "Text editing"
+  },
+  {
+    "name": "align-right",
+    "family": "Text editing"
+  },
+  {
+    "name": "bulleted-list",
+    "family": "Text editing"
+  },
+  {
+    "name": "numbered-list",
+    "family": "Text editing"
+  },
+  {
+    "name": "blockquote",
+    "family": "Text editing"
+  },
+  {
+    "name": "file",
+    "family": "Files & media"
+  },
+  {
+    "name": "file-add",
+    "family": "Files & media"
+  },
+  {
+    "name": "file-check",
+    "family": "Files & media"
+  },
+  {
+    "name": "file-search",
+    "family": "Files & media"
+  },
+  {
+    "name": "folder-add",
+    "family": "Files & media"
+  },
+  {
+    "name": "save",
+    "family": "Files & media"
+  },
+  {
+    "name": "paperclip",
+    "family": "Files & media"
+  },
+  {
+    "name": "image",
+    "family": "Files & media"
+  },
+  {
+    "name": "file-video",
+    "family": "Files & media"
+  },
+  {
+    "name": "inbox",
+    "family": "Files & media"
+  },
+  {
+    "name": "sign-in",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "sign-out",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "eye-off",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "user-check",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "user-remove",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "avatar",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "bell-off",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "notification-dot",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "error",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "loading-ring",
+    "family": "Account & alerts"
+  },
+  {
+    "name": "braces",
+    "family": "Code editor"
+  },
+  {
+    "name": "brackets",
+    "family": "Code editor"
+  },
+  {
+    "name": "code-block",
+    "family": "Code editor"
+  },
+  {
+    "name": "file-code",
+    "family": "Code editor"
+  },
+  {
+    "name": "json-file",
+    "family": "Code editor"
+  },
+  {
+    "name": "hash",
+    "family": "Code editor"
+  },
+  {
+    "name": "bug",
+    "family": "Code editor"
+  },
+  {
+    "name": "keyboard",
+    "family": "Code editor"
+  },
+  {
+    "name": "text-cursor",
+    "family": "Code editor"
+  },
+  {
+    "name": "variable",
+    "family": "Code editor"
+  },
+  {
+    "name": "git-branch",
+    "family": "Source control"
+  },
+  {
+    "name": "git-commit",
+    "family": "Source control"
+  },
+  {
+    "name": "git-merge",
+    "family": "Source control"
+  },
+  {
+    "name": "git-fork",
+    "family": "Source control"
+  },
+  {
+    "name": "pull-request",
+    "family": "Source control"
+  },
+  {
+    "name": "diff",
+    "family": "Source control"
+  },
+  {
+    "name": "package",
+    "family": "Source control"
+  },
+  {
+    "name": "tag",
+    "family": "Source control"
+  },
+  {
+    "name": "history",
+    "family": "Source control"
+  },
+  {
+    "name": "test-tube",
+    "family": "Source control"
+  },
+  {
+    "name": "database",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "server",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "hard-drive",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "cloud-upload",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "cloud-download",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "globe",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "network",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "cpu-chip",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "container",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "deployment",
+    "family": "Infrastructure"
+  },
+  {
+    "name": "activity",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "chart-line",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "chart-pie",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "trend-up",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "trend-down",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "cart",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "shopping-bag",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "credit-card",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "wallet",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "receipt",
+    "family": "Data & checkout"
+  },
+  {
+    "name": "first-page",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "last-page",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "breadcrumb",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "accordion",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "carousel",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "right-sidebar",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "top-panel",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "vertical-split",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "horizontal-grip",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "resize-corner",
+    "family": "Panels & paging"
+  },
+  {
+    "name": "paste",
+    "family": "Editor tools"
+  },
+  {
+    "name": "cut",
+    "family": "Editor tools"
+  },
+  {
+    "name": "eraser",
+    "family": "Editor tools"
+  },
+  {
+    "name": "heading",
+    "family": "Editor tools"
+  },
+  {
+    "name": "paragraph",
+    "family": "Editor tools"
+  },
+  {
+    "name": "justify",
+    "family": "Editor tools"
+  },
+  {
+    "name": "increase-indent",
+    "family": "Editor tools"
+  },
+  {
+    "name": "decrease-indent",
+    "family": "Editor tools"
+  },
+  {
+    "name": "wrap-text",
+    "family": "Editor tools"
+  },
+  {
+    "name": "markdown",
+    "family": "Editor tools"
+  },
+  {
+    "name": "pointer-click",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "move-cursor",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "drag",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "select",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "hand",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "focus",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "palette",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "component",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "puzzle-piece",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "printer",
+    "family": "Canvas & design"
+  },
+  {
+    "name": "file-download",
+    "family": "File management"
+  },
+  {
+    "name": "file-upload",
+    "family": "File management"
+  },
+  {
+    "name": "file-lock",
+    "family": "File management"
+  },
+  {
+    "name": "file-image",
+    "family": "File management"
+  },
+  {
+    "name": "pdf-file",
+    "family": "File management"
+  },
+  {
+    "name": "folder-tree",
+    "family": "File management"
+  },
+  {
+    "name": "folder-check",
+    "family": "File management"
+  },
+  {
+    "name": "folder-lock",
+    "family": "File management"
+  },
+  {
+    "name": "inbox-download",
+    "family": "File management"
+  },
+  {
+    "name": "inbox-upload",
+    "family": "File management"
+  },
+  {
+    "name": "message",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "square-message",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "messages",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "at-sign",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "mail-plus",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "mail-check",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "megaphone",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "rss",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "bot",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "headset",
+    "family": "Chat & mail"
+  },
+  {
+    "name": "previous-track",
+    "family": "Media controls"
+  },
+  {
+    "name": "play-circle",
+    "family": "Media controls"
+  },
+  {
+    "name": "stop-circle",
+    "family": "Media controls"
+  },
+  {
+    "name": "volume-off",
+    "family": "Media controls"
+  },
+  {
+    "name": "microphone-off",
+    "family": "Media controls"
+  },
+  {
+    "name": "repeat",
+    "family": "Media controls"
+  },
+  {
+    "name": "shuffle",
+    "family": "Media controls"
+  },
+  {
+    "name": "replay",
+    "family": "Media controls"
+  },
+  {
+    "name": "queue",
+    "family": "Media controls"
+  },
+  {
+    "name": "timer",
+    "family": "Media controls"
+  },
+  {
+    "name": "shield",
+    "family": "Access & status"
+  },
+  {
+    "name": "shield-alert",
+    "family": "Access & status"
+  },
+  {
+    "name": "shield-lock",
+    "family": "Access & status"
+  },
+  {
+    "name": "shield-off",
+    "family": "Access & status"
+  },
+  {
+    "name": "passkey",
+    "family": "Access & status"
+  },
+  {
+    "name": "user-lock",
+    "family": "Access & status"
+  },
+  {
+    "name": "wi-fi-off",
+    "family": "Access & status"
+  },
+  {
+    "name": "loading-dots",
+    "family": "Access & status"
+  },
+  {
+    "name": "loading-pulse",
+    "family": "Access & status"
+  },
+  {
+    "name": "hourglass",
+    "family": "Access & status"
+  },
+  {
+    "name": "inline-code",
+    "family": "Code & builds"
+  },
+  {
+    "name": "function",
+    "family": "Code & builds"
+  },
+  {
+    "name": "lambda",
+    "family": "Code & builds"
+  },
+  {
+    "name": "regex",
+    "family": "Code & builds"
+  },
+  {
+    "name": "binary",
+    "family": "Code & builds"
+  },
+  {
+    "name": "console-log",
+    "family": "Code & builds"
+  },
+  {
+    "name": "breakpoint",
+    "family": "Code & builds"
+  },
+  {
+    "name": "api",
+    "family": "Code & builds"
+  },
+  {
+    "name": "webhook",
+    "family": "Code & builds"
+  },
+  {
+    "name": "pipeline",
+    "family": "Code & builds"
+  },
+  {
+    "name": "server-stack",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "database-check",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "database-lock",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "ethernet",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "usb",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "memory",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "circuit-board",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "open-package",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "package-check",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "sitemap",
+    "family": "Systems & storage"
+  },
+  {
+    "name": "area-chart",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "donut-chart",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "scatter-chart",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "speedometer",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "calculator",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "percent",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "bank",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "coins",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "barcode",
+    "family": "Metrics & billing"
+  },
+  {
+    "name": "qr-code",
+    "family": "Metrics & billing"
+  }
+]
